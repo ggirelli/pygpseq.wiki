@@ -1,0 +1,1 @@
+`pygpseq` is published under the MIT License - Copyright (c) 2017-18 Gabriele Girelli
