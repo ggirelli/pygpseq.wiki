@@ -1,0 +1,6 @@
+* [Introduction](Home)
+* [Installation](Install)
+* [Usage](Usage)
+* [Contributing](Contributing)
+    - [Contributing Guidelines](https://ggirelli.github.io/pygpseq/contributing)
+    - [Code of conduct](https://ggirelli.github.io/pygpseq/code_of_conduct)
