@@ -2,7 +2,13 @@
 
 #### Introduction
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad quis, autem saepe officia ratione esse a obcaecati quia! Iure incidunt consequatur rerum iusto commodi laboriosam corrupti accusantium, amet aperiam facere.
+The GPSeq technique uses a restriction enzyme to cut, with different probability, peripheral and central loci in fixed nuclei. The restricted sites are then ligated to a linker, compatible with both imaging and sequencing.
+
+Imaging is generally used as a validation step, to verify that restriction was properly performed and that growing rings of digestion were generated (confirmed by STED). On the other hand, information on the restricted regions sequence can is obtained through sequencing.
+
+Usually, a GPSeq experiment consists of a series of conditions in which the restriction happens with increasing probability towards the nuclear center. Thus, confirming the presence of and characterizing the growing rings of digestions is a necessary step when setting up the method.
+
+Moreover, analysis of FISH signal radial positions can be used to validate the centrality estimated by GPSeq.
 
 #### Documentation
 
