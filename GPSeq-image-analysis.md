@@ -1,3 +1,10 @@
+* [Prepare your data](#prepare-your-data)
+* [Run `gpseq_anim`](#run-gpseq_anim)
+    - [Important parameters](#important-parameters)
+    - [Technical and minor parameters](#technical-and-minor-parameters)
+    - [Advanced parameters](#advanced-parameters)
+* [Interpret the output](#interpret-the-output)
+
 The `gpseq_anim` (**GPSeq** **an**alysis of **im**ages) script analyzes a multi-condition GPSeq image dataset. Run `gpseq_anim -h` for more details.
 
 ### Prepare your data
