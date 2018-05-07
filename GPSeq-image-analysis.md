@@ -48,7 +48,7 @@ Run `gpseq_anim` with no parameters for a *brief* recap of all its parameters. R
 usage: gpseq_anim [-h]
                   [--skip [{inst,seg,an,box,plot,report} [{inst,seg,an,box,plot,report} ...]]]
                   [-l log] [-a Z Y X] [-U unit] [-d dna_name [dna_name ...]]
-                  [-s sig_name [sig_name ...]] [-z min_z]
+                  [-s sig_name [sig_name ...]] [-z min_z] [-R min_radius]
                   [--seg-type {sum_proj,max_proj,3d}]
                   [--an-type {sum_proj,max_proj,3d,mid}]
                   [--mid-type {central,largest,maxIsum}]
@@ -63,7 +63,7 @@ usage: gpseq_anim [-h]
 
 #### Important parameters
 
-* `-a` to specify the voxel sides in Z/Y/X order (space-separated).
+* `-a` to specify the voxel sides in Z/Y/X order (space-separated). This parameter is critical for proper isotropic distance calculations in 3D.
 * `-d` to specify the DNA stain channel. Multiple channels can be specified. For each series, the specified channels are matched agains the series channels and the first match is used.
 * `-s` to specify the GPSeq signal channel. Multiple channels can be specified. For each series, the specified channels are matched agains the series channels and the first match is used.
 * `--seg-type` to specify how to segment the nuclei based on the DNA stain channel. Available segmentation types are:
@@ -97,6 +97,7 @@ usage: gpseq_anim [-h]
 * `-l` to specify a different log file path. Defaults to `outputDirectory/log`.
 * `-U` for the unit of measurement of the voxel aspect data (`nm` by default).
 * `-z` for the minimum number of slices occupied by an object to be considered a nucleus. If the provided value is >1, then it is interpreted as the number of slices. If the value is instead in the \[0; 1] interval, it is then interpreted as the fraction of the Z-stack (in number of slices) that need to be occupied.
+* `-R` for the minimum radius (in vx) of an object. Objects with a volume lower than a sphere of the specified radius are discarded during segmentation. Default to 10 vx.
 * `--sigma-density` for the smoothing parameter applied when building the density profile of nuclear feature during the filtering step (see `--nuclear-sel`).
 * `--sigma-smooth` for the smoothing parameter applied to the profiles.
 * `--description` to provide a readable lable for each condition. It expects a space separated list of `condition:description` strings, where `condition` is the name of a condition folder and `description` is a descriptive labels used in plots instead of the default folder names. Use -- after the last one if not followed by another flag.
