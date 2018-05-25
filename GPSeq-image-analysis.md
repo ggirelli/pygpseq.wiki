@@ -36,13 +36,13 @@ In the example, the path to `inputDirectory` should be provided. In the case in 
 
 ### Run `gpseq_anim`
 
-The most basic way of running `gpseq_anim`, which uses the default values of all optional parameters, requires only the path to an input directory (see the **prepare your data** for details on the proper input directory structure) and of an output directory (created if not present). For example:
+The most basic way of running `gpseq_anim`, which uses the default values of all optional parameters, requires only the path to an input directory (see the "**prepare your data**" for details on the proper input directory structure) and of an output directory (created if not present). For example:
 
 ```bash
 gpseq_anim /home/ggirelli/Data/input /home/ggirelli/Data/output
 ```
 
-Run `gpseq_anim` with no parameters for a *brief* recap of all its parameters. Run it with `gpseq_anim -h` for a detailed help page.
+Run `gpseq_anim` with no parameters for a *brief* recap of all its options. Run it with `-h` for a detailed help page.
 
 ```bash
 usage: gpseq_anim [-h]
