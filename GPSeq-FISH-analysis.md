@@ -22,12 +22,12 @@ gpseq_fromfish /home/ggirelli/dot_coordinates_table.tsv /home/ggirelli/dna_stain
 Run `gpseq_fromfish` with no parameters for a *brief* recap of all the options. Run it with `-h` for a detailed help page.
 
 ```bash
-usage: gpseq_fromfish [-h] [-a Z Y X] [-d sep] [-D npx] [-t nthreads]
-                      [-m folder] [-M prefix] [-P axis_fraction]
+usage: gpseq_fromfish [-h] [-a Z Y X] [-d sep] [-D npx]
+                      [--dist-type {center_max,center_percentile,diffusion}]
+                      [-t nthreads] [-m folder] [-M prefix] [-P axis_fraction]
                       [-C channel [channel ...]] [--inreg INREG]
-                      [--nbins NBINS] [-y] [--labeled] [--compressed]
-                      [--center-as-percentile] [--dilate-Z] [--noplot]
-                      [--no-compart-plot] [--version]
+                      [--nbins NBINS] [-u] [-y] [--labeled] [--compressed]
+                      [--dilate-Z] [--noplot] [--no-compart-plot] [--version]
                       dotCoords imdir outdir
 ```
 
@@ -36,7 +36,7 @@ usage: gpseq_fromfish [-h] [-a Z Y X] [-d sep] [-D npx] [-t nthreads]
 - `-a` to specify the voxel sides in Z/Y/X order (space-separated). This parameter is critical for proper isotropic distance calculations in 3D.
 - `-D` to specify of how many pixels to dilate the nuclear masks.
 - `-C` to specify channels that should be disregarded during the analysis.
-- `--center-as-percentile` to define the nuclear center as the 1% voxels with the highest distance from the nuclear lamina (mask border), as opposed to the default which regards only the top voxel(s) as center.
+- `--dist-type` to specify how to calculate the lamina distance. `center_percentile` (default) to define the nuclear center as the 1% voxels with the highest distance from the nuclear lamina (mask border). `center_max` regards only the top voxel(s) as center. `diffusion` simulates enzyme diffusion (assuming and homogeneously dense nucleus) with an iterative anisotropic Gaussian blurring and uses the time at which the enzyme reaches a voxel as proxy for the "distance" from lamina.
 - `--dilate-Z` to dilate the nuclear masks also over Z, instead of the default which is only over XY. The dilation is isotropic, i.e., it takes into account the voxel side aspect provided with `-a` to proportionally dilate over the different dimensions.
 
 #### If segmentation was previously run
@@ -57,6 +57,7 @@ usage: gpseq_fromfish [-h] [-a Z Y X] [-d sep] [-D npx] [-t nthreads]
 - `-t` to parallelize over multiple threads.
 - `--inreg` to change the regular expression used to identify tiff images.
 - `-y` to skip the settings confirmation prompt and proceed with the analysis directly. This is especially useful when running a number of analyses from a batch script.
+* `-u` to trigger debugging mode, which saves a number of intermediate results.
 - `--noplot` to disble all plots.
 - `--no-compart-plot` to disable plots related to the nuclear compartment analysis.
 

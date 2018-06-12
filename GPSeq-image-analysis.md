@@ -49,15 +49,16 @@ usage: gpseq_anim [-h]
                   [--skip [{inst,seg,an,box,plot,report} [{inst,seg,an,box,plot,report} ...]]]
                   [-l log] [-a Z Y X] [-U unit] [-d dna_name [dna_name ...]]
                   [-s sig_name [sig_name ...]] [-z min_z] [-R min_radius]
-                  [--seg-type {sum_proj,max_proj,3d}]
+                  [--seg-type {sum_proj,max_proj,3d}] [-m folder] [-M prefix]
                   [--an-type {sum_proj,max_proj,3d,mid}]
                   [--mid-type {central,largest,maxIsum}]
+                  [--dist-type {center_max,center_percentile,diffusion}]
                   [--nuclear-sel [{size,surf,shape,sumI,meanI,flat_size,flat_sumI} [{size,surf,shape,sumI,meanI,flat_size,flat_sumI} ...]]]
                   [--sigma-smooth sigmaValue] [--sigma-density sigmaValue]
                   [--description [DESCRIPTION [DESCRIPTION ...]]]
                   [-t nthreads] [--note NOTE] [--regexp REGEXP]
-                  [--nbins NBINS] [--no-hole-filling] [--center-as-percentile]
-                  [-r] [-n] [-u] [--version]
+                  [--nbins NBINS] [--no-hole-filling] [--labeled]
+                  [--compressed] [-r] [-n] [-u] [-y] [--version]
                   inDir outDir
 ```
 
@@ -79,6 +80,7 @@ usage: gpseq_anim [-h]
     - `central` to select the slice in the middle of the nucleus Z-stack.
     - `largest` to select the nuclear slice with the largest area.
     - `maxIsum` to select the nuclear slice with the largest intensity integral.
+- `--dist-type` to specify how to calculate the lamina distance. `center_percentile` (default) to define the nuclear center as the 1% voxels with the highest distance from the nuclear lamina (mask border). `center_max` regards only the top voxel(s) as center. `diffusion` simulates enzyme diffusion (assuming and homogeneously dense nucleus) with an iterative anisotropic Gaussian blurring and uses the time at which the enzyme reaches a voxel as proxy for the "distance" from lamina.
 * `--nuclear-sel` to specify the features used to sub-select nuclei. For each feature, the major peak in the distribution is identified and only nuclei in its FWHM are retained. If no selection features are specified, the nuclei are not filterd. Up to three (3) selection features are currently allowed. Ultimately, this allows to extract the most homogeneous nuclear population from the current sample. Available features for nuclear selection are:
     - `size` for the volume in voxels (if `--seg-type` was not `3d`, this corresponds to the `flat_size` feature).
     - `surf` for the nuclear surface (available only with `--seg-type 3D`).
@@ -91,6 +93,13 @@ usage: gpseq_anim [-h]
 * `--center-as-percentile` to define the nuclear center as the set of voxels with the top percentile lamin distance. By default, the voxel(s) with the maximum lamin distance are used as center instead.
 * `-r` to re-scale images if deconvolved with the Huygens suite.
 * `-n` to normalize the distances for inter-nuclear comparison.
+
+#### If segmentation was previously run
+
+- `-m` to provide the path to a folder with the previously generated masks. The masks are generated and saved to the provided folder if not found.
+- `-M` for the prefix of the masks.
+- `--labeled` whether to generate/expect binary or labeled masks.
+- `--compressed` whether to generate masks in compressed tiff format. The compressed format is not comaptible with FIJI, use `tiffcu` to un/compress them if needed.
 
 #### Technical and minor parameters
 
