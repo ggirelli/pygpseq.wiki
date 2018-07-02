@@ -28,7 +28,7 @@ sudo -H pip3 install .
 
 #### On Windows
 
-We do not offer instructions for Windows setup, but the package, being Python3-pure, is compatible with the Microsoft OS. We warmly welcome any contribution regarding the proper instructions for this system! Check out our [contributing guidelines](https://ggirelli.github.io/pygpseq/contributing) for more details.
+We do not offer instructions for Windows setup, but the package, being Python3-pure, is compatible with the Microsoft OS. We warmly welcome any contributions regarding the proper instructions for this system! Check out our [contributing guidelines](https://ggirelli.github.io/pygpseq/contributing) for more details.
 
 ### Got stuck?
 
