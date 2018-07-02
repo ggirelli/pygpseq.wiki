@@ -4,6 +4,7 @@
     - [GPSeq image analysis](Gpseq-image-analysis)
     - [GPSeq FISH analysis](GPSeq-FISH-analysis)
     - [TIFF tools](TIFF-tools)
+* [F.A.Q.](FAQ)
 * [Contributing](Contributing)
     - [Contributing Guidelines](https://ggirelli.github.io/pygpseq/contributing)
     - [Code of conduct](https://ggirelli.github.io/pygpseq/code_of_conduct)
