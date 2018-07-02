@@ -1,3 +1,12 @@
+* [Prepare your data](#prepare-your-data)
+* [Run `gpseq_fromfish`](#run-gpseq_anim)
+    - [Important parameters](#important-parameters)
+    - [If segmentation was previously run](#if-segmentation-was-previously-run)
+    - [Additional parameters](#additional-parameters)
+    - [Advanced parameters](#advanced-parameters)
+* [Interpret the output](#interpret-the-output)
+* [Merge the output from multiple datasets with `gpseq_fromfish_merge`](#merge-the-output-from-multiple-datasets-with-gpseq_fromfish_merge)
+
 The `gpseq_fromfish` script allows to add GPSeq-like information (i.e., radial position) to FISH signals retrieved with other tools. Run `gpseq_fromfish -h` for more details.
 
 ### Prepare your data
