@@ -1,1 +1,1 @@
-`pygpseq v3.0.4` is published under the MIT License - Copyright (c) 2017-18 Gabriele Girelli
+`pygpseq v3.2.1` is published under the MIT License - Copyright (c) 2017-18 Gabriele Girelli
