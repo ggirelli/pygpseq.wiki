@@ -1,6 +1,6 @@
 * [Introduction](Home)
 * [Installation](Install)
-* [Usage](Usage)
+* Usage
     - [GPSeq image analysis](Gpseq-image-analysis)
     - [GPSeq FISH analysis](GPSeq-FISH-analysis)
     - [TIFF tools](TIFF-tools)

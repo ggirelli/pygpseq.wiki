@@ -16,5 +16,8 @@ Use the sidebar on the right to navigate `pygpseq` docs!
 
 * [Introduction](Home) to go back to this page.
 * [Installation](Installation) for how to setup and maintain the pipeline on your local computer.
-* [Usage](Usage) for instructions on how to run the scripts included in `pygpseq`.
+* *Usage* subpages for instructions on how to run the scripts included in `pygpseq`.
+    - [GPSeq image analysis](Gpseq-image-analysis)
+    - [GPSeq FISH analysis](GPSeq-FISH-analysis)
+    - [TIFF tools](TIFF-tools)
 * [Contributing](Contributing) on how to contribute to `pygpseq`.
