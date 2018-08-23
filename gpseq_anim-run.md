@@ -1,42 +1,8 @@
-* [Prepare your data](#prepare-your-data)
-* [Run `gpseq_anim`](#run-gpseq_anim)
-    - [Important parameters](#important-parameters)
-    - [Technical and minor parameters](#technical-and-minor-parameters)
-    - [Advanced parameters](#advanced-parameters)
-* [Interpret the output](#interpret-the-output)
+* [Important parameters](#important-parameters)
+* [Technical and minor parameters](#technical-and-minor-parameters)
+* [Advanced parameters](#advanced-parameters)
 
-The `gpseq_anim` (**GPSeq** **an**alysis of **im**ages) script analyzes a multi-condition GPSeq image dataset. Run `gpseq_anim -h` for more details.
-
-### Prepare your data
-
-Given that GPSeq is a multi-condition experiment, the tool requires the path to an input folder, which contains one sub-folder per condition. The condition folders contain the tiff images.
-
-For example, in a classical experiment with 6 conditions, the expected input directory structure would be the following:
-
-```bash
-inputDirectory
- + 1min
-   - dapi.channel001.series001.tif
-   - ...
-   - cy5.channel002.series002.tif
-   - ...
- + 5min
-   - ...
- + 10min
-   - ...
- + 15min
-   - ...
- + 30min
-   - ...
- + overnight
-   - ...
-```
-
-In the example, the path to `inputDirectory` should be provided. In the case in which the input directory does not contain any sub-folders with tiff files matching the tiff pattern (see advanced options below), an error will be triggerd and the execution will be halted.
-
-### Run `gpseq_anim`
-
-The most basic way of running `gpseq_anim`, which uses the default values of all optional parameters, requires only the path to an input directory (see the "**prepare your data**" for details on the proper input directory structure) and of an output directory (created if not present). For example:
+The most basic way of running `gpseq_anim`, which uses the default values of all optional parameters, requires only the path to an input directory (see the [input page](gpseq_anim-input) for details on the proper input directory structure) and of an output directory (created if not present). For example:
 
 ```bash
 gpseq_anim /home/ggirelli/Data/input /home/ggirelli/Data/output
@@ -126,7 +92,3 @@ usage: gpseq_anim [-h]
 * `-t` to specify how many threads to use for parallelization. It is limited to the maximum number of threads detected by the `multiprocessing` package.
 * `--regexp` to provide a regular expression used to identify the tiff images.
 * `-u` to trigger debugging mode, which saves a number of intermediate results.
-
-### Interpret the output
-
-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cum ipsam eligendi ipsum minus quae magnam modi ad ex ea? Nihil sunt est, eligendi accusamus consequatur laborum eos excepturi corrupti similique!

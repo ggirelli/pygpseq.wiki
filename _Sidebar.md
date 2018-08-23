@@ -1,9 +1,20 @@
 * [Introduction](Home)
 * [Installation](Install)
-* Usage
-    - [GPSeq image analysis](Gpseq-image-analysis)
-    - [GPSeq FISH analysis](GPSeq-FISH-analysis)
-    - [TIFF tools](TIFF-tools)
+* GPSeq image analysis
+    - [`anim`: input](gpseq_anim-input)
+    - [`anim`: run](gpseq_anim-run)
+    - [`anim`: output](gpseq_anim-output)
+* GPSeq FISH analysis
+    - [`fromfish`: input](gpseq_fromfish-input)
+    - [`fromfish`: run](gpseq_fromfish-run)
+    - [`fromfish`: output](gpseq_fromfish-output)
+    - [`fromfish_merge`](gpseq_fromfish_merge)
+* TIFF tools
+    - [`auto3dseg`](tiff_auto3dseg)
+    - [`findoof`](tiff_findoof)
+    - [`split`](tiff_split)
+    - [Un/Compress (`tiffcu`)](tiffcu)
+    - [Conversion (from: `nd2`)](TIFF-conversion)
 * [F.A.Q.](F.A.Q.)
 * [Contributing](Contributing)
     - [Contributing Guidelines](https://ggirelli.github.io/pygpseq/contributing)
