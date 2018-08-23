@@ -16,7 +16,7 @@ usage: gpseq_anim [-h]
                   [-l log] [-a Z Y X] [-U unit] [-d dna_name [dna_name ...]]
                   [-s sig_name [sig_name ...]] [-z min_z] [-R min_radius]
                   [--seg-type {sum_proj,max_proj,3d}] [-m folder] [-M prefix]
-                  [--an-type {sum_proj,max_proj,3d,mid}]
+                  [-2 MAN2DDIR] [--an-type {sum_proj,max_proj,3d,mid}]
                   [--mid-type {central,largest,maxIsum}]
                   [--dist-type {center_max,center_percentile,diffusion}]
                   [--nuclear-sel [{size,surf,shape,sumI,meanI,flat_size,flat_sumI} [{size,surf,shape,sumI,meanI,flat_size,flat_sumI} ...]]]
@@ -64,6 +64,7 @@ usage: gpseq_anim [-h]
 
 - `-m` to provide the path to a folder with the previously generated masks. The masks are generated and saved to the provided folder if not found.
 - `-M` for the prefix of the masks.
+- `-2` for a folder containing (manual) 2D segmented images, that are enforced on the automatic 3D segmentation. Use `--labeled` if the 2D segmented images are labeled.
 - `--labeled` whether to generate/expect binary or labeled masks.
 - `--compressed` whether to generate masks in compressed tiff format. The compressed format is not comaptible with FIJI, use `tiffcu` to un/compress them if needed.
 
