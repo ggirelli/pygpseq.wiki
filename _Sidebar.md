@@ -1,15 +1,15 @@
 * [Introduction](Home)
 * [Installation](Install)
-* GPSeq image analysis
+* **GPSeq image analysis**
     - [`anim`: input](gpseq_anim-input)
     - [`anim`: run](gpseq_anim-run)
     - [`anim`: output](gpseq_anim-output)
-* GPSeq FISH analysis
+* **GPSeq FISH analysis**
     - [`fromfish`: input](gpseq_fromfish-input)
     - [`fromfish`: run](gpseq_fromfish-run)
     - [`fromfish`: output](gpseq_fromfish-output)
     - [`fromfish_merge`](gpseq_fromfish_merge)
-* TIFF tools
+* **TIFF tools**
     - [`auto3dseg`](tiff_auto3dseg)
     - [`findoof`](tiff_findoof)
     - [`split`](tiff_split)

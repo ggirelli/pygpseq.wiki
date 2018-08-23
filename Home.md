@@ -17,16 +17,16 @@ Use the sidebar on the right to navigate `pygpseq` docs!
 * [Introduction](Home) to go back to this page.
 * [Installation](Installation) for how to setup and maintain the pipeline on your local computer.
 * Corresponding script pages for instructions on how to run them.
-    - GPSeq image analysis
+    - **GPSeq image analysis**
         + [`anim`: input](gpseq_anim-input)
         + [`anim`: run](gpseq_anim-run)
         + [`anim`: output](gpseq_anim-output)
-    - GPSeq FISH analysis
+    - **GPSeq FISH analysis**
         + [`fromfish`: input](gpseq_fromfish-input)
         + [`fromfish`: run](gpseq_fromfish-run)
         + [`fromfish`: output](gpseq_fromfish-output)
         + [`fromfish_merge`](gpseq_fromfish_merge)
-    - TIFF tools
+    - **TIFF tools**
         + [`auto3dseg`](tiff_auto3dseg)
         + [`findoof`](tiff_findoof)
         + [`split`](tiff_split)
