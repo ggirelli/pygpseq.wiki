@@ -36,7 +36,7 @@ optional arguments:
                         current position.
   -a Z Y X, --aspect Z Y X
                         Physical size of Z, Y and X voxel sides. Default:
-                        300.0 132.0 132.0
+                        300.0 130.0 130.0
   -d sep, --delimiter sep
                         Column separator in input tables.
   -t nthreads, --threads nthreads
