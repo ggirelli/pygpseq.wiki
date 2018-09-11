@@ -13,9 +13,9 @@ Split images are generated left-to-right, top-to-bottom, e.g.,
 
 Examples:
 
-- Square images of 100x100 px
+- Square images of 100x100 px  
 `tiff_split big_image.tif split_out_dir 100 -e`
-- Rectangular images of 125x100 px
+- Rectangular images of 125x100 px  
 `tiff_split big_image.tif split_out_dir 100 125 -e`
 
 
