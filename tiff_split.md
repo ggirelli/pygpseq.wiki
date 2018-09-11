@@ -4,11 +4,18 @@ If the original dimensions are not multiples of the specified side, a portion of
 
 If the input image is a 3D stack, it will be split only on XY and the output images will have the same number of slices. Using the `-2` option, only the first slice is split (i.e., the output will be in 2D).
 
-Split images are generated left-to-right, top-to-bottom, e.g.,
+By default, split images are generated left-to-right, top-to-bottom, e.g.,
 ```
 1 2 3
 4 5 6
 7 8 9
+```
+
+Use the option `-I` to generate them top-to-bottom, left-to-right, e.g.,
+``` 
+1 4 7
+2 5 8
+3 6 9
 ```
 
 Examples:
