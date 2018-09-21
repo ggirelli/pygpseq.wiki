@@ -31,5 +31,5 @@ Use the sidebar on the right to navigate `pygpseq` docs!
         + [`findoof`](tiff_findoof)
         + [`split`](tiff_split)
         + [Un/Compress (`tiffcu`)](tiffcu)
-        + [Conversion (from: `nd2`)](TIFF-conversion)
+        + [Conversion (from: `nd2`, `czi`)](TIFF-conversion)
 * [Contributing](Contributing) on how to contribute to `pygpseq`.
