@@ -14,7 +14,7 @@
     - [`findoof`](tiff_findoof)
     - [`split`](tiff_split)
     - [Un/Compress (`tiffcu`)](tiffcu)
-    - [Conversion (from: `nd2`)](TIFF-conversion)
+    - [Conversion](TIFF-conversion)
 * [F.A.Q.](F.A.Q.)
 * [Contributing](Contributing)
     - [Contributing Guidelines](https://ggirelli.github.io/pygpseq/contributing)
